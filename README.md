@@ -9,3 +9,8 @@
 - 撞击对手可以抢走皇冠。时间结束时，冠数最多的车获胜。
 
 网页为单人试玩版。
+
+[下载 Windows 完整版](https://github.com/huaqiuren/crown-crash-67/releases/latest/download/CrownCrash-67-Windows.zip)（64 位，约 1.26 GB）
+
+完整解压，运行 **CrashCrown.exe**。联机需要使用相同版本并连接同一台服务器。
+
