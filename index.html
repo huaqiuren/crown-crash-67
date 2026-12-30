@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#101d31"><link rel="icon" href="data:,"><title>皇冠碰撞 · 67 餐厅</title><meta name="description" content="开车撞穿 67 餐厅，和五辆赛车争夺皇冠。点开即玩。">
+<link rel="stylesheet" href="track.css"></head>
+<body><main id="app">
+<div id="stage"></div><div id="shade"></div>
+<div id="head"><b class="brand"><i></i> INK RALLY</b><div class="topbtns"><button id="audio" aria-label="声音" title="声音">声音 开</button><button id="pause" hidden aria-label="暂停">Ⅱ</button></div></div>
+<section id="cover">
+<div class="badge"><span>67</span> 餐厅争夺赛</div>
+<h1><em>皇冠</em><br><strong>碰撞</strong></h1>
+<div id="tagline">撞穿餐厅，抢走对手的皇冠</div>
+<div id="actions"><button id="start" disabled>准备赛道</button><button id="drive" aria-label="更换车辆">换车 <b>›</b></button></div>
+<div class="foot"><a hidden id="windows" href="https://github.com/huaqiuren/crown-crash-67/releases/latest/download/CrownCrash-67-Windows.zip">Windows 完整版</a><span hidden></span><button id="copy">复制链接</button></div>
+<div id="tips" aria-live="polite"></div>
+</section>
+<section id="hud" hidden>
+<div id="score" class="bar"><b class="crown"></b><strong id="total">0</strong><span id="place">1 / 6</span></div>
+<div id="clock" class="bar">1:30</div>
+<div id="notice"></div><div id="flash"></div>
+<div id="driver" class="bar"><strong id="speed">0</strong> <small>KM/H</small><div class="meter"><i id="life"></i></div><div class="meter boost"><i id="tank"></i></div></div>
+<div id="item" class="bar"></div><div id="hint">A D 转向　S 倒车　Shift 加速　E 道具</div>
+<div id="pads"><div><button data-key="ArrowLeft" aria-label="左转">◀</button><button data-key="ArrowRight" aria-label="右转">▶</button></div>
+<div><button data-key="KeyS">倒车</button><button data-key="KeyE">道具</button><button data-key="ShiftLeft">加速</button></div></div>
+</section>
+<section id="overlay" hidden><div class="sheet"><i>INK RALLY</i><h2 id="heading"></h2><div id="results"></div><button id="again"></button><button id="menu">回到车库</button></div></section>
+<noscript>请开启 JavaScript 或下载 Windows 完整版</noscript></main>
+<script type="module" src="game.js"></script></body></html>
