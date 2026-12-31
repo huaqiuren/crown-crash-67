@@ -3,36 +3,36 @@
 <meta name="theme-color" content="#101d31"><link rel="icon" href="data:,"><title>皇冠碰撞 · 67 餐厅</title><meta name="description" content="开车撞穿 67 餐厅，和五辆赛车争夺皇冠。点开即玩。">
 <meta property="og:type" content="website"><meta property="og:title" content="皇冠碰撞 · 67 餐厅"><meta property="og:description" content="开车冲进餐厅，90 秒抢皇冠。电脑和手机打开就玩。"><meta property="og:url" content="https://huaqiuren.github.io/crown-crash-67/"><meta property="og:image" content="https://huaqiuren.github.io/crown-crash-67/race.jpg?v=type67"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/cut.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/text.woff2?v=drive2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/lap.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="track.css?v=type67"></head>
+<link rel="stylesheet" href="track.css?v=drive2"></head>
 <body><main id="app">
 <div id="stage"></div><div id="shade"></div>
-<div id="head"><b class="brand"><i></i> INK RALLY</b><div class="topbtns"><button id="audio" aria-label="声音" title="声音">声音 开</button><button id="pause" hidden aria-label="暂停">Ⅱ</button></div></div>
+<div id="head"><b class="brand"><i></i> INK RALLY</b><div class="topbtns"><button id="audio" aria-label="声音" aria-pressed="true" title="声音"><i></i></button><button id="pause" hidden aria-label="暂停"><i></i></button></div></div>
 <section id="cover">
 <div class="badge"><span>67</span> 餐厅争夺赛</div>
 <h1><em>皇冠</em><br><strong>碰撞</strong></h1>
-<div id="tagline">撞穿餐厅，抢走对手的皇冠</div>
+
 <div id="actions"><button id="start" disabled>准备赛道</button><button id="drive" aria-label="更换车辆">换车 <b>›</b></button></div>
 <div class="foot"><a id="windows" title="下载 Windows 64 位压缩包，约 1.26 GB" href="https://github.com/huaqiuren/crown-crash-67/releases/latest/download/CrownCrash-67-Windows.zip">Windows 完整版</a><span></span><button id="copy">复制链接</button></div>
 <div id="tips" aria-live="polite"></div>
 </section>
 <section id="hud" hidden>
-<div id="score" class="bar"><b class="crown"></b><strong id="total">0</strong><span id="place">1 / 6</span></div>
-<div id="clock" class="bar">1:30</div>
-<div id="notice"></div><div id="flash"></div>
+<div id="score" class="bar" aria-label="皇冠和排名"><b class="crown"></b><strong id="total">0</strong><span id="place">1 / 6</span></div>
+<div id="clock" class="bar" role="timer">1:30</div>
+<div id="notice"></div><div id="surge" aria-hidden="true"></div><div id="flash"></div>
 <div id="driver" class="bar"><strong id="speed">0</strong> <small>KM/H</small><div class="meter"><i id="life"></i></div><div class="meter boost"><i id="tank"></i></div></div>
-<div id="item" class="bar"></div><div id="hint">A D 转向　S 倒车　Shift 加速　E 道具</div>
-<div id="pads"><div><button data-key="ArrowLeft" aria-label="左转">◀</button><button data-key="ArrowRight" aria-label="右转">▶</button></div>
-<div><button data-key="KeyS">倒车</button><button data-key="KeyE">道具</button><button data-key="ShiftLeft">加速</button></div></div>
+<div id="item" class="bar"></div><div id="hint"><kbd>A D</kbd>转向 <kbd>S</kbd>倒车 <kbd>Shift</kbd>加速 <kbd>E</kbd>道具</div>
+<div id="pads"><div class="steer"><button data-key="ArrowLeft" aria-label="左转">◀</button><button data-key="ArrowRight" aria-label="右转">▶</button></div>
+<div class="pedals"><button data-key="KeyS">倒车</button><button data-key="KeyE">道具</button><button data-key="ShiftLeft">加速</button></div></div>
 </section>
-<section id="overlay" hidden><div class="sheet"><i>INK RALLY</i><h2 id="heading"></h2><div id="results"></div><button id="again"></button><button id="menu">回到车库</button></div></section>
+<section id="overlay" role="dialog" aria-labelledby="heading" hidden><div class="sheet"><i>INK RALLY</i><h2 id="heading"></h2><div id="results"></div><button id="again"></button><button id="menu">车库</button></div></section>
 <noscript>请开启 JavaScript 或下载 Windows 完整版</noscript></main>
 <script type="module">
 const start=document.getElementById('start');
-async function loadGame(){try {await import('./game.js?v=67c')} catch {
- try {await import('./game.js?v=67c2')} catch {
+async function loadGame(){try {await import('./game.js?v=drive2')} catch {
+ try {await import('./game.js?v=drive2retry')} catch {
  start.textContent='重新加载';start.disabled=false;start.onclick=()=>location.reload();
- document.getElementById('tips').textContent='网络中断，请刷新重试'}}}
+ document.getElementById('tips').textContent='网络中断'}}}
 loadGame()
 </script></body></html>
